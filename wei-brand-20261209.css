@@ -91,3 +91,9 @@ header.site-header,.site-header{background:#142c40!important;border-color:#fffff
 .mobile-nav{background:#142c40!important;color:#fff9ee!important}
 .mobile-nav a{color:#fff9ee!important}
 .pad.records,.pad.secrets{background:#f8f2e7!important}
+
+/* Verified case durations; no changes to wording, data, or layout. */
+.hero .proof.p1 strong,.milestone-line.tax-desktop-line strong i,.case .period strong,
+.case .achievement,.sold-highlight,.before-after figure:nth-child(2) figcaption span:last-child{
+ color:#bd1723!important;-webkit-text-fill-color:#bd1723!important
+}
