@@ -97,3 +97,55 @@ header.site-header,.site-header{background:#142c40!important;border-color:#fffff
 .case .achievement,.sold-highlight,.before-after figure:nth-child(2) figcaption span:last-child{
  color:#bd1723!important;-webkit-text-fill-color:#bd1723!important
 }
+
+/* V8 strategy funnel: graduated blue-slate sections with consistently legible cards. */
+main>.hero{background:radial-gradient(ellipse at 80% 20%,#3b596f 0%,#263f54 46%,#142c40 90%)!important;color:#f5f9fd!important}
+main>.hero .hero-subtitle strong{color:#ffe2a9!important}
+main>.hero .questions{color:#f4f8fc!important;gap:9px 12px}
+main>.hero .questions>span{display:flex;align-items:center;gap:8px;width:fit-content;max-width:100%;padding:5px 9px;border:1px solid #7493aa;border-radius:8px;background:#223d54;color:#f4f8fc!important;font-weight:750}
+main>.hero .questions svg{width:19px;height:19px;flex:none;color:#a8dbed!important}
+main>.audience{background:#213b50!important}
+main>.pad.profile{background:#29465c!important}
+main>.pad.records{background:#243f55!important}
+main>.pad.strategy{background:#2e4b61!important}
+main>.pad.secrets{background:#27445a!important}
+main>.feedback{background:#2b485e!important}
+main>.contact{background:#1e374b!important}
+main>footer{background:#142c40!important;color:#e3edf5!important;border-color:#648198!important}
+main>footer a{color:#f5f9fd!important}
+main>.pad{color:#eff6fb; border-top:1px solid #85a6ba4d}
+main>.pad .section-heading :is(h2,h3,p), main>.pad .section-heading>span,main>.profile .profile-copy :is(h2,h3,p),main>.profile .profile-copy :is(strong,b,span),main>.contact>div:first-child :is(h2,p),main>.contact>div:first-child .contact-subtitle{color:#f4f9fd!important}
+main>.pad .section-heading>span{background:transparent!important;color:#c3e3f5!important}
+main>.pad :is(.case,.secret,.contactcard,.feedback-card,.feedback-item,.matched-card,.method-card,.audience-card,.milestone-card,.record-case,.secret-step){background:#edf4fa!important;color:#233b50!important;border-color:#96aec0!important}
+main>.pad :is(.case-content,.secret,.contactcard,.feedback-card,.feedback-item,.matched-card,.method-card,.audience-card,.milestone-card) :is(h2,h3,h4,p,li){color:#233b50!important}
+main>.secrets .case-conclusion{color:#214c68!important}
+main>.contact .contactcard a{color:#20475f}
+main>.pad a:focus-visible,main>.pad button:focus-visible{outline:3px solid #ffce79;outline-offset:3px}
+main>.pad .swipe-hint{color:#dcecf7!important}
+main>.pad .contact-meeting,main>.pad .meeting,main>.pad .line{background:#087937!important;color:#fff!important}
+main>.profile .intro :is(h2,h3,p),main>.profile .intro :is(strong,b,span){color:#f4f9fd!important}
+main>.pad .section-heading>*{color:#f4f9fd!important}
+main>.pad .section-heading h2 span{color:#f4f9fd!important}
+main>.pad .section-heading>span:first-child{color:#b9d9eb!important}
+main>.pad .steps article,main>.pad .steps>div,main>.pad .audgrid article,main>.pad .audgrid>div,main>.pad .matched-cases article,main>.pad .feedback-topic-card,main>.pad .feedbackimg{border-color:#9db4c5!important;background:#eaf2f8!important;color:#263e52!important}
+main>.pad :is(.steps article,.steps>div,.audgrid article,.audgrid>div,.matched-cases article,.feedback-topic-card,.feedbackimg) :is(h2,h3,h4,p,li):not(.sold-highlight){color:#233b50!important}
+main>.pad :is(.bridge,.closing,.match-intro,.record-note,.teaser){color:#edf6fc!important}
+main>.pad .teaser a:not(.line){color:#142c40}
+main>.profile .milestone-line{color:#f2f8fc!important;border-color:#8ea9bc!important;background:#213b50!important}
+main>.profile .milestone-line :is(p,span,small){color:#eef7fd!important}
+main>.profile .milestone-line strong{color:#fff!important}
+main>.profile .milestone-line.tax-desktop-line strong i{color:#ff9b9e!important;-webkit-text-fill-color:#ff9b9e!important}
+main>.hero .actions .primary{background:#087937!important;color:#fff!important}
+main>.hero .actions .primary:hover,main>.pad .contact-meeting:hover{background:#075e2d!important}
+main>.hero .actions a:focus-visible{outline:3px solid #ffce79;outline-offset:3px}
+
+/* V8.1: give the milestone badge intrinsic contrast; mobile social links in their own footer space. */
+.case .achievement{background:#ffe6e8!important;color:#861d29!important;-webkit-text-fill-color:#861d29!important;border-color:#b84851!important}
+@media(max-width:760px){
+ main>.wei-contact-dock.wei-icon-dock{position:static;display:flex;align-items:center;flex-direction:column;gap:12px;width:100%;padding:23px 0 max(23px,env(safe-area-inset-bottom));background:#142c40;border-top:1px solid #668299}
+ main>.wei-icon-dock a{width:54px;min-width:54px;height:54px;min-height:54px}
+ main>.wei-icon-dock a svg{width:26px;height:26px}
+ main>.wei-icon-dock .wei-ln{margin-bottom:0}
+ main>.wei-icon-dock .wei-ln b{display:none}
+}
+main>.profile .milestone-line b{color:#e3f0fa!important;-webkit-text-fill-color:#e3f0fa!important}
