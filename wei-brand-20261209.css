@@ -82,3 +82,12 @@ body{color:var(--text)}
 .profile-section .profile-visual,.hero .visual{background:none!important}
 
 main>footer .footer-socials,.hero~.float,main>a.float{display:none!important}
+
+/* Shared V4 navy navigation and warm case canvas. */
+header.site-header,.site-header{background:#142c40!important;border-color:#ffffff2e!important;color:#fff9ee!important}
+.site-header nav a,.site-header .brand,.site-header .brand>*{color:#fff9ee!important}
+.site-header .brand>span{color:#e8c687!important}
+.site-header .menu-button{color:#fff9ee!important}
+.mobile-nav{background:#142c40!important;color:#fff9ee!important}
+.mobile-nav a{color:#fff9ee!important}
+.pad.records,.pad.secrets{background:#f8f2e7!important}
