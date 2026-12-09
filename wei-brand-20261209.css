@@ -80,3 +80,5 @@ body{color:var(--text)}
 .profile-section .profile-proof,.hero .proof{background:#fbf8ee!important;border-color:#c8b18f!important;box-shadow:0 12px 25px #101f3442!important}
 .profile-section .profile-proof span,.hero .proof span{color:#2b4557!important}
 .profile-section .profile-visual,.hero .visual{background:none!important}
+
+main>footer .footer-socials,.hero~.float,main>a.float{display:none!important}
